@@ -16,9 +16,9 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: fdb2de4
-- Reused lab files, tests and examples: [identify and acknowledge]
-- Feature branch and PR: [name, URL and saved PR file in evidence/]
+- Starting commit: fdb2de4661e1627361caf1866ad7afb663af59f7
+- Reused lab files, tests and examples: calculator.py, 
+- Feature branch and PR: [name, URL and saved PR file in evidence/] batch-calculator, 
 - Self-review: [what you checked in the diff and the outcome]
 
 ## 2. Test failure, diagnosis and fix
@@ -26,9 +26,9 @@ submit the final CI run as a separate PDF or screenshot.
 Plan this before fixing the chosen missing requirement or defect. An initially
 missing feature is acceptable; retain the test in the final suite.
 
-- Requirement and retained test: [R number, test file/function]
-- Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
+- Requirement and retained test: R3/R5, batch_calculator.py, process_calculation
+- Expected result and actual failure: the error code for UNKNOWN_OPERATION was spelt wrong in batch_calculator.py, I noticed this when trying to create tests in test_calculator.py for the error code.
+- Before/fix commits: 6587f587c1db91fcc51c9949389f9a70ebb39a67
 - Failing/passing local runs: [commands, outcomes and saved log paths]
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
 - CI diagnosis: [event, runner, job, failed step and useful log message]
