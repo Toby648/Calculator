@@ -12,7 +12,7 @@ The program prints Result: followed by the answer.
 
 To stop the program, press ctrl + c
 
-#How to test it
+## How to test it
 Make sure you are in the venv and have pytest installed
 Run: ./check.sh
 
