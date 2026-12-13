@@ -57,6 +57,6 @@ def process_calculation(operation, a_text, b_text):
     else:
         status = "ERROR"
         result = ""
-        error_code = "UNKOWN_OPERATION"
+        error_code = "UNKNOWN_OPERATION"
 
     return(status, result, error_code)
